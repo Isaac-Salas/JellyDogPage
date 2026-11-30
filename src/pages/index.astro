@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import jellydog from "/images/JellyDogRef.webp";
 ---
 
 <html lang="en" data-theme="dark">
@@ -12,7 +13,7 @@ import "../styles/global.css";
 	</head>
 	<body>
 		<div style="display: flex; align-items: center; justify-content: center; height: 100vh;">
-			<img style="object-fit: cover; height: 100%; image-rendering: pixelated;" src="images\JellyDogRef.webp">
+			<img style="object-fit: cover; height: 100%; image-rendering: pixelated;" src={jellydog.src} alt="JellyDog" />
 		</div>
 	</body>
 </html>
